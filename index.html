@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Svetlana Bandura Atelier | Amsterdam</title>
+
+<meta name="description" content="Ателье в Амстердаме. Пошив, ремонт одежды, подгонка по фигуре.">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Montserrat&display=swap" rel="stylesheet">
+
+<style>
+body {margin:0;background:#0f0f0f;color:#fff;font-family:Montserrat;}
+nav {position:fixed;width:100%;padding:15px;background:#000;}
+nav a {color:white;margin:10px;text-decoration:none;}
+header {height:100vh;background:url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd47') center/cover no-repeat;display:flex;justify-content:center;align-items:center;text-align:center;}
+h1 {font-family:Playfair Display;font-size:60px;}
+section {padding:80px 20px;max-width:1100px;margin:auto;}
+.button {border:1px solid gold;color:gold;padding:10px 25px;text-decoration:none;}
+.gallery img {width:100%;height:250px;object-fit:cover;margin-top:10px;}
+.lang {position:fixed;top:10px;right:10px;}
+.whatsapp {position:fixed;bottom:20px;right:20px;background:green;color:white;padding:15px;border-radius:50%;}
+</style>
+
+<script>
+function setLang(lang){
+document.querySelectorAll('[data-lang]').forEach(el=>{
+el.style.display = el.getAttribute('data-lang') === lang ? 'block' : 'none';
+});
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="lang">
+<button onclick="setLang('ru')">RU</button>
+<button onclick="setLang('en')">EN</button>
+<button onclick="setLang('nl')">NL</button>
+</div>
+
+<header>
+<div>
+<h1>Svetlana Bandura</h1>
+
+<p data-lang="ru">Премиум ателье в Амстердаме</p>
+<p data-lang="en" style="display:none;">Premium tailoring in Amsterdam</p>
+<p data-lang="nl" style="display:none;">Premium atelier in Amsterdam</p>
+
+<a href="#contact" class="button">Записаться</a>
+</div>
+</header>
+
+<section>
+<h2>Услуги</h2>
+<p data-lang="ru">Пошив, ремонт, подгонка одежды</p>
+<p data-lang="en" style="display:none;">Tailoring, repairs, fitting</p>
+<p data-lang="nl" style="display:none;">Kleding reparatie en maatwerk</p>
+</section>
+
+<section class="gallery">
+<h2>Портфолио</h2>
+
+<!-- ВСТАВЬ СЮДА СВОИ ФОТО -->
+<img src="https://images.unsplash.com/photo-1495121605193-b116b5b09a0e">
+<img src="https://images.unsplash.com/photo-1520975922203-b8c8b6a8b82d">
+
+</section>
+
+<section>
+<h2>Онлайн запись</h2>
+
+<iframe src="https://calendly.com" width="100%" height="400"></iframe>
+
+</section>
+
+<section id="contact">
+<h2>Контакты</h2>
+<p>📍 Amsterdam</p>
+<p>📞 +31 XXX XXX XXX</p>
+</section>
+
+<a class="whatsapp" href="https://wa.me/31XXXXXXXXX">💬</a>
+
+</body>
+</html>
